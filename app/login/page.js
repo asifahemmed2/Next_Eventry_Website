@@ -3,14 +3,14 @@ import LoginForm from '@/components/auth/LoginForm';
 
 const LoginPage = () => {
     return (
-        <section className="h-screen grid place-items-center">
+        <section className="grid h-screen place-items-center">
             <div className="max-w-[450px] w-full mx-auto p-6 border border-gray-700/20 rounded-md">
-                <h4 className="font-bold text-2xl">Sign in</h4>
+                <h4 className="text-2xl font-bold">Sign in</h4>
                 <LoginForm />
-                <span className="text-center text-xs text-gray-500">
-                    Don't have an account?
+                <span className="text-xs text-center text-gray-500">
+                    Don&apos;t have an account?
                     <Link
-                        className="underline hover:text-indigo-600 mx-1"
+                        className="mx-1 underline hover:text-indigo-600"
                         href="/register"
                     >
                         Register
